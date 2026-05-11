@@ -1,0 +1,35 @@
+.navbar {
+  height: 80px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.navbar h2 {
+  color: #0f172a;
+}
+
+.nav-right {
+  display: flex;
+  gap: 12px;
+}
+
+.dark-btn,
+.logout-btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.dark-btn {
+  background: #f1f5f9;
+}
+
+.logout-btn {
+  background: #ef4444;
+  color: white;
+}

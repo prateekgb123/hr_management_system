@@ -1,0 +1,116 @@
+.employee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.employee-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.employee-card:hover {
+  transform: translateY(-5px);
+}
+
+.employee-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.employee-header img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+}
+
+.employee-header h3 {
+  color: #0f172a;
+}
+
+.employee-header p {
+  color: #64748b;
+}
+
+.employee-details p {
+  margin-bottom: 10px;
+  color: #475569;
+  line-height: 1.5;
+}
+.employee-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 30px;
+}
+
+.search-input {
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  border: 1px solid #cbd5e1;
+
+  width: 250px;
+}
+
+.employee-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+  gap: 20px;
+}
+
+.employee-card {
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 4px 12px rgba(0,0,0,0.08);
+}
+
+.employee-card h3 {
+
+  margin-bottom: 10px;
+}
+
+.employee-card p {
+
+  color: #64748b;
+
+  margin-bottom: 8px;
+}
+
+.delete-btn {
+
+  margin-top: 15px;
+
+  background: #ef4444;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 16px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+}
